@@ -24,7 +24,7 @@
 
 ### 🚀 Live demo
 
-**[insider-cluster-buy-radar-frontend.vercel.app](https://insider-cluster-buy-radar-frontend.vercel.app)** — the UI, hosted on Vercel. Cluster data comes from the FastAPI backend and its SQLite database, so the hosted UI loads but needs the backend running locally — clone the repo and follow **Run it** below.
+**[insider-cluster-buy-radar-frontend.vercel.app](https://insider-cluster-buy-radar-frontend.vercel.app)** — the UI, hosted on Vercel. Cluster data comes from the FastAPI backend and its SQLite database, so the hosted UI loads but needs the backend running locally — clone the repo and follow **Run it** below. Want the whole app live, not just the UI? The backend is a plain FastAPI app — deploy it as a web service on Railway or Render with the same commands in **Run it** (Vercel's serverless functions can't run it).
 
 ### 📸 Screenshots
 
