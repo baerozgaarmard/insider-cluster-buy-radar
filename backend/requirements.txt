@@ -1,0 +1,4 @@
+fastapi==0.165.0
+uvicorn[standard]==0.34.0
+# Optional, only for PostgreSQL (DATABASE_URL set to postgres://...):
+# psycopg[binary]
