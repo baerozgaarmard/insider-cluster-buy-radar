@@ -22,6 +22,16 @@
 
 </div>
 
+### 🚀 Live demo
+
+**[insider-cluster-buy-radar-frontend.vercel.app](https://insider-cluster-buy-radar-frontend.vercel.app)** — the UI, hosted on Vercel. Cluster data comes from the FastAPI backend and its SQLite database, so the hosted UI loads but needs the backend running locally — clone the repo and follow **Run it** below.
+
+### 📸 Screenshots
+
+![Cluster feed — 2 real Salesforce clusters](docs/screenshots/clusters.png)
+
+![Cluster detail — every trade links to its SEC Form 4 filing](docs/screenshots/cluster-detail.png)
+
 ---
 
 ### 👋 About
